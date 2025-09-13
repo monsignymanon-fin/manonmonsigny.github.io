@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Manon Monsigny — Markets & Commodities</title>
+  <meta name="description" content="Manon Monsigny — Engineer with financial expertise. Energy & commodities, markets analysis, quant projects." />
+  <meta name="author" content="Manon Monsigny" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0d12; --fg:#e8eaed; --muted:#aab2bf; --accent:#6ee7b7; --card:#11141b; --line:#222734;
+      --link:#8ab4f8; --pill:#0f1723; --shadow: 0 10px 30px rgba(0,0,0,.35);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;}
+    a{color:var(--link);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1024px;margin:0 auto;padding:28px 18px 80px}
+    header{display:flex;gap:24px;align-items:center;margin:8px 0 20px}
+    .avatar{width:84px;height:84px;border-radius:20px;background:linear-gradient(145deg,#1a2030,#0e1320);display:grid;place-items:center;border:1px solid var(--line);box-shadow:var(--shadow);}
+    .avatar span{font-weight:700;font-size:30px;letter-spacing:1px}
+    .hgroup h1{margin:0 0 6px;font-size:28px;}
+    .hgroup p{margin:0;color:var(--muted)}
+    .cta{margin-left:auto;display:flex;flex-wrap:wrap;gap:10px}
+    .btn{border:1px solid var(--line);background:var(--pill);color:var(--fg);padding:10px 14px;border-radius:12px;display:inline-flex;gap:8px;align-items:center}
+    .btn:hover{border-color:#2f374a}
+
+    .grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}
+    @media (max-width:900px){.grid{grid-template-columns:1fr}}
+
+    section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 18px 10px;box-shadow:var(--shadow)}
+    section h2{margin:0 0 14px;font-size:16px;letter-spacing:.3px;text-transform:uppercase;color:#cbd5e1}
+    .pill{display:inline-block;font-size:12px;color:#d1fae5;background:#113023;border:1px solid #1f3c2f;padding:4px 8px;border-radius:999px;margin-right:6px}
+    ul{margin:10px 0 12px 18px}
+    li{margin:6px 0}
+
+    .item{padding:12px;border-top:1px dashed var(--line)}
+    .item:first-child{border-top:none}
+    .row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .row b{font-weight:600}
+    .muted{color:var(--muted)}
+    .badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+    .badge{border:1px solid var(--line);background:var(--pill);padding:6px 10px;border-radius:999px;font-size:12px;color:#c7cedb}
+
+    .project{border-left:3px solid var(--accent);padding-left:12px;margin:12px 0}
+    .foot{margin-top:22px;display:flex;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:13px}
+
+    @media print{
+      :root{--bg:#fff;--fg:#111;--muted:#555;--card:#fff;--line:#e5e7eb;--link:#1d4ed8}
+      .wrap{padding:0}
+      header,.btn,.foot{box-shadow:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="avatar" aria-hidden="true"><span>MM</span></div>
+      <div class="hgroup">
+        <h1>Manon Monsigny</h1>
+        <p>Engineer with financial expertise — energy & commodities • markets & quant</p>
+        <p class="muted">Paris, France · <a href="mailto:monsignymanon49@gmail.com">monsignymanon49@gmail.com</a> · +33 7 76 69 78 27 · <a href="#" id="lnk">LinkedIn</a></p>
+      </div>
+    </header>
+
+    <div class="grid">
+      <section id="about">
+        <h2>Profile</h2>
+        <p>I’m a French engineer and MiM student at HEC Paris with a focus on financial markets. I combine energy & commodities fundamentals with quantitative analysis (Python, econometrics) and love fast‑moving, math‑driven environments.</p>
+        <div class="badges">
+          <span class="badge">Commodities</span>
+          <span class="badge">Energy (Gas & Power)</span>
+          <span class="badge">Trading & Research</span>
+          <span class="badge">Python / Power BI</span>
+          <span class="badge">GARCH / FIGARCH</span>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <p><b>Email</b> · <a href="mailto:monsignymanon49@gmail.com">monsignymanon49@gmail.com</a></p>
+        <p><b>Phone</b> · +33 7 76 69 78 27</p>
+        <p><b>Location</b> · Paris, France</p>
+        <p><b>Resume (PDF)</b> · <em>Add link here</em></p>
+      </section>
+
+      <section id="experience">
+        <h2>Experience</h2>
+        <div class="item">
+          <div class="row"><b>Amundi — Private Equity Infrastructure Intern (AET Fund)</b><span class="muted">Paris · Sep 2025 – Present</span></div>
+          <ul>
+            <li>Built project finance models and valuations (DCF, IRR, sensitivities) for renewable energy assets.</li>
+            <li>Supported debt structuring, PPAs and regulatory analysis for investment decisions.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <div class="row"><b>Equinor — LPG Trading Desk Intern</b><span class="muted">Stavanger (Norway) · Jun 2025 – Aug 2025</span></div>
+          <ul>
+            <li>Physical desk with collaboration with the paper desk; Polish LPG fundamentals (balances, imports, freight).</li>
+            <li>Monitored pricing structures/spreads; built Python‑enhanced Excel/Power BI models (Kpler, Argus, Platts).</li>
+            <li>Received a graduate trading offer; could not accept due to two remaining study years.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <div class="row"><b>Adient — Business Intelligence Analyst (Part‑time)</b><span class="muted">London · Jun 2023 – Apr 2024</span></div>
+          <ul>
+            <li>Automated >500k rows ingestion; delivered dynamic Power BI dashboards (+26% reporting efficiency).</li>
+          </ul>
+        </div>
+        <div class="item">
+          <div class="row"><b>EY Parthenon — Strategy Consultant Intern</b><span class="muted">Paris · Jun 2023 – Oct 2023</span></div>
+          <ul>
+            <li>Power sector market analysis (capacity, demand forecasts, pricing trends) and national roadmap project.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2>Projects & Activities</h2>
+        <div class="project">
+          <b>Weekly Gas & Power Analysis — HEC Bourse</b>
+          <p>Write weekly market notes for ~150 internal readers; decode price drivers, spreads and volatility regime shifts.</p>
+        </div>
+        <div class="project">
+          <b>Wheat Volatility (2022–2023) — Quant Research</b>
+          <p>GARCH/FIGARCH analysis highlighting shock persistence post‑Ukraine war and risk‑management implications.</p>
+        </div>
+        <div class="project">
+          <b>AmplifyME — Glencore & Trafigura Simulations</b>
+          <p>Live trading sims on biofuels and other commodities; market‑making and directional strategies.</p>
+        </div>
+        <div class="project">
+          <b>Equinor Freight & Shipping Training (ongoing)</b>
+          <p>Tanker ops, charterparty basics, laytime & demurrage; deepening logistics understanding behind commodities.</p>
+        </div>
+      </section>
+
+      <section id="education">
+        <h2>Education</h2>
+        <div class="item"><div class="row"><b>HEC Paris — MiM (Financial Markets)</b><span class="muted">2024 – 2027</span></div>
+          <ul><li>First‑Class Honours (GPA 3.82/4.00). Macroeconomics, Applied Time Series, ML for Econometrics, EU Energy Policies.</li></ul>
+        </div>
+        <div class="item"><div class="row"><b>Imperial College London — MSc Materials</b><span class="muted">2023 – 2024</span></div>
+          <ul><li>First‑Class Honours (GPA 3.90/4.00). Thesis: ML for mechanics of solids (TensorFlow, NumPy, Pandas).</li></ul>
+        </div>
+        <div class="item"><div class="row"><b>Arts et Métiers ParisTech — BEng & MEng Mechanical</b><span class="muted">2021 – 2024</span></div>
+          <ul><li>Ranked 1st/1175 three consecutive years. Energy major; Maths for Finance minor (options, stochastic processes, Python).</li></ul>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h2>Skills</h2>
+        <div class="badges">
+          <span class="badge">Python</span><span class="badge">SQL</span><span class="badge">VBA</span><span class="badge">Power BI</span><span class="badge">LaTeX</span>
+          <span class="badge">French (Native)</span><span class="badge">English (Fluent)</span><span class="badge">Spanish (Fluent)</span>
+        </div>
+      </section>
+    </div>
+
+    <div class="foot">
+      <span>© <script>document.write(new Date().getFullYear())</script> Manon Monsigny</span>
+      <span>•</span>
+      <span>Built with vanilla HTML/CSS — deploy on GitHub Pages</span>
+    </div>
+  </div>
+
+  <script>
+    // Optional: set your LinkedIn URL here
+    document.getElementById('lnk').href = 'https://www.linkedin.com/in/your-handle/';
+  </script>
+</body>
+</html>
